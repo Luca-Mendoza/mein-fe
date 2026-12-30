@@ -145,66 +145,6 @@
               </div>
             </div>
 
-            <!-- 2. XTECHARG (Finalizado) -->
-            <div class="experience group cursor-pointer w-full" routerLink="d/xtech">
-              <div
-                class="date w-full h-full flex flex-col justify-end items-end md:justify-start md:items-start tablets:w-1/5 tablets:justify-center tablets:items-center gap-3">
-                <img src="assets/imgs/xtecharg.jpeg" alt="XTECH Logo"
-                  class="w-12 h-12 md:w-14 md:h-14 object-contain rounded" />
-                <span
-                  class="text-[11px] uppercase tracking-widest text-white/50 tablets:text-[0.7rem] tablets:leading-6">{{
-                  'HOME.EXPERIENCE_SECTION.XTECH.DATE_FROM' | translate }}</span>
-              </div>
-
-              <div class="info flex flex-col h-full flex-1 min-w-0">
-                <h3
-                  class="relative text-white text-2xlg tracking-wide pb-2 transition-all duration-300 group-hover:text-[#00718f]">
-                  <span
-                    class="relative after:content-[''] after:absolute after:w-full after:scale-x-0 after:h-[2px] after:bottom-0 after:left-0 after:bg-[#00718f] after:origin-bottom-right after:transition-transform after:duration-300 group-hover:after:scale-x-100 group-hover:after:origin-bottom-left">
-                    {{ 'HOME.EXPERIENCE_SECTION.XTECH.TITLE' | translate }}
-                  </span>
-                </h3>
-                <div
-                  class="flex items-center gap-2 text-[0.8rem] font-semibold tracking-widest text-cyan-400/60 -mt-2 mb-3">
-                  <span>
-                    {{ 'HOME.EXPERIENCE_SECTION.XTECH.EMPLOYMENT_STATUS' | translate }}
-                  </span>
-                  <span class="text-white/30">·</span>
-                  <a class="relative z-10 text-cyan-400/60 hover:text-[#00718f] transition-colors duration-300"
-                    [href]="'HOME.EXPERIENCE_SECTION.XTECH.LINKEDIN_URL' | translate" target="_blank"
-                    rel="noopener noreferrer" (click)="$event.stopPropagation()">
-                    {{ 'HOME.EXPERIENCE_SECTION.XTECH.LINKEDIN_LABEL' | translate }}
-                  </a>
-                </div>
-                <p class="flex-grow">
-                  {{ 'HOME.EXPERIENCE_SECTION.XTECH.PREVIEW' | translate }}
-                </p>
-                <div class="flex flex-wrap gap-2">
-                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Angular</div>
-                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">NestJS</div>
-                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">PostgreSQL</div>
-                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">TypeORM</div>
-                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">OAuth2/Google API</div>
-                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Docker</div>
-                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Dokploy</div>
-                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Angular Material</div>
-                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Tailwind CSS</div>
-                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">GitHub Actions</div>
-                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">OpenAI API</div>
-                </div>
-
-                <div class="experience__cta mt-auto w-full flex justify-end">
-                  <button
-                    class="flex items-center gap-2 text-white transition-all duration-300 group-hover:text-[#00718f] group-hover:shadow-lg cursor-pointer">
-                    <span
-                      class="relative group-hover:text-[#00718f] after:content-[''] after:absolute after:w-full after:scale-x-0 after:h-[2px] after:bottom-0 after:left-0 after:bg-[#00718f] after:origin-bottom-right after:transition-transform after:duration-300 group-hover:after:scale-x-100 group-hover:after:origin-bottom-left">
-                      {{ 'COMMON.SEE_MORE_INFO' | translate }}
-                    </span>
-                    <lucide-icon name="arrow-right" class="w-5 h-5 group-hover:text-[#00718f]" />
-                  </button>
-                </div>
-              </div>
-            </div>
             <div class="experience group cursor-pointer w-full" routerLink="d/los_jazmines">
               <div
                 class="date w-full h-full flex flex-col justify-center items-center md:justify-center md:items-center tablets:w-1/5 tablets:justify-center tablets:items-center gap-2">
@@ -239,10 +179,15 @@
                   {{ 'HOME.EXPERIENCE_SECTION.LOS_JAZMINES.PREVIEW' | translate }}
                 </p>
                 <div class="flex flex-wrap gap-2">
-                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Angular Standalone</div>
-                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">NestJS</div>
+                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Angular 21</div>
+                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">NestJS 11</div>
                   <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">PostgreSQL</div>
+                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">TypeORM</div>
+                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">NgRx</div>
                   <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Mercado Pago API</div>
+                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Google Maps API</div>
+                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">OpenAI API</div>
+                  <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">WebSockets</div>
                   <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Tailwind CSS</div>
                   <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Docker</div>
                 </div>
@@ -389,6 +334,47 @@
                     <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">
                       Stripe
                     </div>
+                  </div>
+
+                  <div class="experience__cta mt-auto w-full flex justify-end">
+                    <button
+                      class="flex items-center gap-2 text-white transition-all duration-300 group-hover:text-[#00718f] group-hover:shadow-lg cursor-pointer">
+                      <span
+                        class="relative group-hover:text-[#00718f] after:content-[''] after:absolute after:w-full after:scale-x-0 after:h-[2px] after:bottom-0 after:left-0 after:bg-[#00718f] after:origin-bottom-right after:transition-transform after:duration-300 group-hover:after:scale-x-100 group-hover:after:origin-bottom-left">
+                        {{ 'COMMON.SEE_MORE_INFO' | translate }}
+                      </span>
+                      <lucide-icon name="arrow-right" class="w-5 h-5 group-hover:text-[#00718f]" />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="experience group cursor-pointer w-full" routerLink="d/xtech">
+                <div class="avatar flex-shrink-0 flex items-center justify-center p-0 border-none bg-transparent shadow-none">
+                  <img src="assets/imgs/xtecharg_bg.png" alt="XTECHARG" class="w-full max-h-14 object-contain border-none bg-transparent shadow-none" />
+                </div>
+                <div class="info flex flex-col h-full flex-1 min-w-0">
+                  <h3
+                    class="relative text-white text-2xlg tracking-wide pb-2 transition-all duration-300 group-hover:text-[#00718f]">
+                    <span
+                      class="relative after:content-[''] after:absolute after:w-full after:scale-x-0 after:h-[2px] after:bottom-0 after:left-0 after:bg-[#00718f] after:origin-bottom-right after:transition-transform after:duration-300 group-hover:after:scale-x-100 group-hover:after:origin-bottom-left">
+                      {{ 'HOME.PROJECTS_SECTION.XTECH.TITLE' | translate }}
+                    </span>
+                  </h3>
+                  <p class="flex-grow">
+                    {{ 'HOME.PROJECTS_SECTION.XTECH.DESCRIPTION' | translate }}
+                  </p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Angular</div>
+                    <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">NestJS</div>
+                    <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">PostgreSQL</div>
+                    <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">TypeORM</div>
+                    <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">OAuth2/Google API</div>
+                    <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Docker</div>
+                    <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Dokploy</div>
+                    <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Angular Material</div>
+                    <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">Tailwind CSS</div>
+                    <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">GitHub Actions</div>
+                    <div class="px-3 py-1 bg-cyan-900/50 text-cyan-400 rounded-md text-sm">OpenAI API</div>
                   </div>
 
                   <div class="experience__cta mt-auto w-full flex justify-end">

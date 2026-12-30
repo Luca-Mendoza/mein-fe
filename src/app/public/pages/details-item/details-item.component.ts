@@ -195,7 +195,7 @@ export class DetailsItemComponent implements OnInit, OnDestroy {
     };
     this.isExperience = true;
     this.currentIndex = 0;
-    this.setNavigationLinks(['event_loop_club', 'xtech', 'los_jazmines', 'siete_ideas']);
+    this.setNavigationLinks(['event_loop_club', 'los_jazmines', 'siete_ideas']);
     this.prevLabel = this.translationService.translate('DETAILS.PREVIOUS_EXPERIENCE');
     this.nextLabel = this.translationService.translate('DETAILS.NEXT_EXPERIENCE');
   }
@@ -240,8 +240,8 @@ export class DetailsItemComponent implements OnInit, OnDestroy {
       }
     };
     this.isExperience = true;
-    this.currentIndex = 3;
-    this.setNavigationLinks(['event_loop_club', 'xtech', 'los_jazmines', 'siete_ideas']);
+    this.currentIndex = 2;
+    this.setNavigationLinks(['event_loop_club', 'los_jazmines', 'siete_ideas']);
     this.prevLabel = this.translationService.translate('DETAILS.PREVIOUS_EXPERIENCE');
     this.nextLabel = this.translationService.translate('DETAILS.NEXT_EXPERIENCE');
   }
@@ -256,22 +256,22 @@ export class DetailsItemComponent implements OnInit, OnDestroy {
       type: this.detailCopy('Experience', 'Experiencia'),
       company: 'Los Jazmines',
       title: this.translationService.translate('HOME.EXPERIENCE_SECTION.LOS_JAZMINES.TITLE'),
-      date: this.detailCopy('Oct 2024 — Jun 2025', 'Oct. 2024 — Jun. 2025'),
-      duration: this.translationService.translate('DETAILS.PART_TIME'),
+      date: this.detailCopy('Oct 2024 — Dec 2026', 'Oct. 2024 — Dic. 2026'),
+      duration: this.detailCopy('FREELANCE', 'INDEPENDIENTE'),
       summary: this.detailCopy(
-        'Full-stack e-commerce and dispensary membership platform with real-time digital catalog, member tracking, Mercado Pago payment integration, and administrative dashboard.',
-        'Desarrollo integral de plataforma web para dispensario e-commerce con catálogo digital en tiempo real, gestión de socios, membresías, integración de pasarela Mercado Pago y panel administrativo.'
+        'Production full-stack e-commerce platform for Los Jazmines Florería (Tandil, Argentina), featuring scheduled delivery and store pickup with Google Maps, Mercado Pago Checkout Pro, AI support assistant, real-time notifications, and a complete admin backoffice.',
+        'Plataforma e-commerce full-stack en producción para Los Jazmines Florería (Tandil, Argentina), con envíos programados y retiro en sucursal con Google Maps, Mercado Pago Checkout Pro, asistente IA de soporte, notificaciones en tiempo real y backoffice administrativo completo.'
       ),
       focus: [
-        this.detailCopy('Full-Stack Development', 'Desarrollo Full-Stack'),
-        this.detailCopy('E-commerce & Memberships', 'E-commerce y Membresías'),
-        'Mercado Pago API',
-        'Angular Standalone & NestJS'
+        this.detailCopy('Production E-commerce', 'E-commerce en producción'),
+        this.detailCopy('Scheduled Delivery & Maps', 'Envíos y Google Maps'),
+        'Mercado Pago & Webhooks',
+        this.detailCopy('AI Support & Backoffice', 'Asistente IA y Backoffice')
       ],
       highlights: [
-        this.detailCopy('Engineered real-time synchronized digital catalog and checkout.', 'Desarrollé el catálogo digital dinámico y el checkout sincronizado en tiempo real.'),
-        this.detailCopy('Integrated Mercado Pago payment gateway with asynchronous webhooks.', 'Integré la pasarela de pagos Mercado Pago con notificaciones por webhooks.'),
-        this.detailCopy('Built comprehensive member management and admin backoffice module.', 'Construí el módulo de gestión integral de socios y panel de administración.')
+        this.detailCopy('Built multi-step checkout supporting scheduled Tandil delivery and store pickup with embedded Google Maps and WhatsApp order alerts.', 'Desarrollé el checkout multipaso con envío programado en Tandil y retiro en sucursal con Google Maps embebido y alertas por WhatsApp.'),
+        this.detailCopy('Implemented hybrid payment workflows with Mercado Pago Checkout Pro, async webhooks, and manual transfer/cash confirmation.', 'Implementé flujos híbridos de pago con Mercado Pago Checkout Pro, webhooks asincrónicos y confirmación manual por transferencia/efectivo.'),
+        this.detailCopy('Delivered a 20+ module NestJS 11 backend and Angular 21 SSR storefront with AI support chat, loyalty/coupons, raffles, PDF invoicing, and sales analytics.', 'Construí un backend NestJS 11 de 20+ módulos y storefront Angular 21 SSR con asistente IA, cupones/fidelización, sorteos, facturación PDF y analítica de ventas.')
       ],
       description: this.translationService.translate('HOME.EXPERIENCE_SECTION.LOS_JAZMINES.DETAILED_PAGE.ROLE_AND_RESPONSIBILITIES.DESCRIPTION'),
       project_description: this.translationService.translate('HOME.EXPERIENCE_SECTION.LOS_JAZMINES.DETAILED_PAGE.PROJECT_DESCRIPTION.DESCRIPTION'),
@@ -280,28 +280,28 @@ export class DetailsItemComponent implements OnInit, OnDestroy {
       technologies: technologies,
       images: this.translationService.translate('HOME.EXPERIENCE_SECTION.LOS_JAZMINES.DETAILED_PAGE.IMAGES'),
       links: {
-        name: 'Los Jazmines',
-        link: '',
-        assets: 'assets/imgs/eventloop_logo.webp'
+        name: 'losjazminesarg.com',
+        link: 'https://losjazminesarg.com',
+        assets: 'assets/imgs/losjazmines/LJ_logo.svg'
       }
     };
     this.isExperience = true;
-    this.currentIndex = 2;
-    this.setNavigationLinks(['event_loop_club', 'xtech', 'los_jazmines', 'siete_ideas']);
+    this.currentIndex = 1;
+    this.setNavigationLinks(['event_loop_club', 'los_jazmines', 'siete_ideas']);
     this.prevLabel = this.translationService.translate('DETAILS.PREVIOUS_EXPERIENCE');
     this.nextLabel = this.translationService.translate('DETAILS.NEXT_EXPERIENCE');
   }
 
   private loadXtechData() {
-    const challenges = this.translationService.translate('HOME.EXPERIENCE_SECTION.XTECH.DETAILED_PAGE.CHALLENGES');
-    const learnings = this.translationService.translate('HOME.EXPERIENCE_SECTION.XTECH.DETAILED_PAGE.LEARNINGS');
-    const technologies = this.translationService.translate('HOME.EXPERIENCE_SECTION.XTECH.DETAILED_PAGE.TECHNOLOGIES');
+    const challenges = this.translationService.translate('HOME.PROJECTS_SECTION.XTECH.DETAILED_PAGE.CHALLENGES');
+    const learnings = this.translationService.translate('HOME.PROJECTS_SECTION.XTECH.DETAILED_PAGE.LEARNINGS');
+    const technologies = this.translationService.translate('HOME.PROJECTS_SECTION.XTECH.DETAILED_PAGE.TECHNOLOGIES');
 
     this.item = {
       id: 'xtech',
-      type: this.detailCopy('Experience', 'Experiencia'),
+      type: this.detailCopy('Project', 'Proyecto'),
       company: 'XTECHARG',
-      title: this.translationService.translate('HOME.EXPERIENCE_SECTION.XTECH.TITLE'),
+      title: this.translationService.translate('HOME.PROJECTS_SECTION.XTECH.TITLE'),
       date: this.detailCopy('Jul 2025 — Mar 2026', 'Jul. 2025 — Mar. 2026'),
       duration: this.translationService.translate('DETAILS.PART_TIME'),
       summary: this.detailCopy(
@@ -319,23 +319,23 @@ export class DetailsItemComponent implements OnInit, OnDestroy {
         this.detailCopy('Implemented modular APIs, RBAC, auth flows and payment providers.', 'Implementé APIs modulares, RBAC, autenticación y proveedores de pago.'),
         this.detailCopy('Led code reviews, roadmap decisions and production delivery.', 'Lideré code reviews, decisiones de roadmap y entregas a producción.')
       ],
-      description: this.translationService.translate('HOME.EXPERIENCE_SECTION.XTECH.DETAILED_PAGE.ROLE_AND_RESPONSIBILITIES.DESCRIPTION'),
-      project_description: this.translationService.translate('HOME.EXPERIENCE_SECTION.XTECH.DETAILED_PAGE.PROJECT_DESCRIPTION.DESCRIPTION'),
+      description: this.translationService.translate('HOME.PROJECTS_SECTION.XTECH.DETAILED_PAGE.ROLE_AND_RESPONSIBILITIES.DESCRIPTION'),
+      project_description: this.translationService.translate('HOME.PROJECTS_SECTION.XTECH.DETAILED_PAGE.PROJECT_DESCRIPTION.DESCRIPTION'),
       challenges: challenges,
       learnings: learnings,
       technologies: technologies,
-      images: this.translationService.translate('HOME.EXPERIENCE_SECTION.XTECH.DETAILED_PAGE.IMAGES'),
+      images: this.translationService.translate('HOME.PROJECTS_SECTION.XTECH.DETAILED_PAGE.IMAGES'),
       links: {
-        name: 'xtecharg.com',
-        link: 'https://xtecharg.com/',
-        assets: 'assets/imgs/xtecharg.jpeg'
+        name: 'XTECHARG',
+        link: '',
+        assets: 'assets/imgs/xtecharg_bg.png'
       }
     };
-    this.isExperience = true;
-    this.currentIndex = 1;
-    this.setNavigationLinks(['event_loop_club', 'xtech', 'los_jazmines', 'siete_ideas']);
-    this.prevLabel = this.translationService.translate('DETAILS.PREVIOUS_EXPERIENCE');
-    this.nextLabel = this.translationService.translate('DETAILS.NEXT_EXPERIENCE');
+    this.isExperience = false;
+    this.currentIndex = 2;
+    this.setNavigationLinks(['portfolio', 'gamezonia', 'xtech']);
+    this.prevLabel = this.translationService.translate('DETAILS.PREVIOUS_PROJECT');
+    this.nextLabel = this.translationService.translate('DETAILS.NEXT_PROJECT');
   }
 
   private loadPortfolioData() {
@@ -382,7 +382,7 @@ export class DetailsItemComponent implements OnInit, OnDestroy {
     };
     this.isExperience = false;
     this.currentIndex = 0;
-    this.setNavigationLinks(['portfolio', 'gamezonia']);
+    this.setNavigationLinks(['portfolio', 'gamezonia', 'xtech']);
     this.prevLabel = this.translationService.translate('DETAILS.PREVIOUS_PROJECT');
     this.nextLabel = this.translationService.translate('DETAILS.NEXT_PROJECT');
   }
@@ -431,7 +431,7 @@ export class DetailsItemComponent implements OnInit, OnDestroy {
     };
     this.isExperience = false;
     this.currentIndex = 1;
-    this.setNavigationLinks(['portfolio', 'gamezonia']);
+    this.setNavigationLinks(['portfolio', 'gamezonia', 'xtech']);
     this.prevLabel = this.translationService.translate('DETAILS.PREVIOUS_PROJECT');
     this.nextLabel = this.translationService.translate('DETAILS.NEXT_PROJECT');
   }

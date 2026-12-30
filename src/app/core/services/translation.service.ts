@@ -220,169 +220,57 @@ export class TranslationService {
               }
             }
           },
-          XTECH: {
-            DATE_FROM: "JUL 2025 – MAR 2026",
-            TITLE: "Lead Full-Stack Engineer · XTECHARG",
-            PREVIEW: "Technical leadership and end-to-end development of high-performance B2B SaaS platform. Modular architecture, payment gateways, AI chat assistant, and advanced store configuration.",
-            DESCRIPTION: "Technical leadership and end-to-end development of high-performance B2B SaaS platform. Modular architecture, payment gateways, AI chat assistant, and advanced store configuration.",
-            EMPLOYMENT_STATUS: "Freelance Professional",
-            LINKEDIN_LABEL: "XTECHARG",
-            LINKEDIN_URL: "https://www.linkedin.com/company/xtecharg",
-            EXECUTIVE_SUMMARY: "Technical Lead and Full-Stack Architect of XTECHARG, a scalable B2B SaaS and e-commerce platform built from scratch (NestJS + Angular Standalone + PostgreSQL). Designed and implemented the complete system architecture, administration backoffice (multimedia banners, drag & drop categories/tags), multi-level discount/benefit coupon engine, user loyalty program, payment strategy (MercadoPago & CoinPayments Crypto), and AI-driven conversational assistant.",
-            KEY_FEATURES: "Modular admin panel (Multimedia Banners, Categories, Tags with Drag&Drop) · Advanced Coupons/Promotions System · Loyalty & Rewards Program · Multi-Payment Gateway (MercadoPago, CoinPayments Crypto) · In-App AI Assistant (NestJS + OpenAI API streaming) · Invoicing with PDF generation · Expenses & Investment Control · Complete Order Lifecycle & Returns · Analytics Dashboard · Granular RBAC with OAuth2 + JWT · Responsive Angular Material + Tailwind CSS UI",
-            TECHNICAL_ARCHITECTURE: "Backend: NestJS with TypeScript, PostgreSQL + TypeORM, OAuth2 + JWT (refresh tokens in httpOnly cookies), modular architecture with 25+ independent modules. Frontend: Angular Standalone, NgRx state management (Effects, Selectors, Signals), Angular Material + Tailwind CSS, CDK Drag&Drop. Database: PostgreSQL with TypeORM, query optimization, connection pooling, and strategic indexes. Infrastructure & DevOps: Docker (multi-stage builds), Docker Compose, Dokploy, GitHub Actions CI/CD.",
-            METRICS: "Code Quality: >80% test coverage on critical logic, 100% TypeScript strict mode, 0 ESLint errors. Scalability: 1000+ simultaneous users, 25+ independent backend modules, 60+ REST/WebSocket API endpoints.",
-            DETAILED_PAGE: {
-              ROLE_AND_RESPONSIBILITIES: {
-                DESCRIPTION: "As Lead Full-Stack Engineer, I architected and implemented the entire platform from scratch using NestJS and Angular Standalone. Led technical decision-making, system design, database modeling in PostgreSQL with TypeORM, admin backoffice engineering, crypto/fiat payment integrations, security protocols, and CI/CD pipelines with Docker and Dokploy."
-              },
-              PROJECT_DESCRIPTION: {
-                DESCRIPTION: "XTECHARG is a comprehensive B2B SaaS and enterprise e-commerce platform. Features a powerful administration backoffice for managing interactive banners (image/video support), category & tag hierarchies with drag-and-drop ordering, flexible coupon & promotion engines (wallet credit, raffle tickets, point multipliers), loyalty programs, automated PDF invoicing, order workflow control, and AI chatbot support."
-              },
-              CHALLENGES: [
-                {
-                  title: "Scalable Modular Architecture from Scratch",
-                  description: "Designed 15+ independent NestJS modules, each responsible for a specific business domain. Each module encapsulates TypeORM entities, controllers, services, DTOs, and validators. Implemented custom Guards (@RoleProtected, @Public) and decorators for granular role-based authorization (RBAC). Modules communicate through injected services, enabling scalability and reusability without coupling. Challenge: maintaining loose coupling while scaling horizontally without circular dependencies."
-                },
-                {
-                  title: "Strategy Pattern for Multiple Payment Providers",
-                  description: "Implemented the Strategy pattern in PaymentsService abstracting multiple payment providers (Mercado Pago, CoinPayments, transfers, future integrations). Each provider implements a common interface with methods: createPayment(), processPayment(), cancelPayment(). Service maps providers in a Map<PaymentMethod, PaymentProvider>. Allows adding new payment methods without modifying existing logic, following SOLID principles."
-                },
-                {
-                  title: "Advanced Authentication: OAuth2 + JWT + Custom Guards",
-                  description: "Implemented robust authentication system with multiple strategies: OAuth2 Google, JWT local, refresh tokens. Refresh tokens stored in httpOnly cookies. Created custom Guards: JwtAuthGuard for token validation, UserRoleGuard for role-based authorization, @RoleProtected decorator for specifying required roles. Each endpoint automatically validates authentication and authorization. JWT tokens include user claims, roles, permissions with automatic expiration and rotation."
-                },
-                {
-                  title: "NgRx State Management with Complex Effects and Selectors",
-                  description: "Implemented NgRx store with multiple feature states: leftSidebar, rightSidebar, stepper, currentUser, favorites, order, leftSidebarFilters. Each feature has Actions, Reducers, memoized Selectors, and Effects. Used Custom Middleware for complex logic between actions. Memoized Selectors prevent unnecessary renders. Effects handle asynchronous HTTP calls and chained actions. Result: predictable state, easy Redux DevTools debugging, optimized performance."
-                },
-                {
-                  title: "Server-Side Rendering (SSR) for SEO and Performance",
-                  description: "Configured Angular 19 SSR to render components on server before sending to client. Improves SEO (crawlers get complete HTML), LCP (Largest Contentful Paint), and initial experience. Implemented correct NgRx state hydration on server. Configured Angular Platform Server, custom Express server, and server-side lazy loading. Assets pre-loaded and precompiled on server. Result: initial load time reduced ~60%, better SEO ranking, LCP <2.1s."
-                },
-                {
-                  title: "Typed Communication with HTTP Interceptors and Error Handling",
-                  description: "Created HTTP layer service with strict TypeScript types. Implemented custom HttpInterceptor that: 1) Attaches JWT token to headers, 2) Handles errors with retry logic, 3) Transforms HTTP errors to user-friendly messages. Services define typed interfaces for each response. Implemented centralized error handling with try-catch in Effects, mapping HTTP errors to Redux actions. Result: type-safe code, better debugging, consistent user experience."
-                },
-                {
-                  title: "Responsive UI with Angular Material + Tailwind + Animations",
-                  description: "Designed reusable components using Angular Material + Tailwind CSS. Material provides accessible components (buttons, forms, tables, dialogs). Tailwind CSS customizes styles with utility classes. Implemented custom Angular animations (expandCollapse, slide, zoom) for smooth transitions. Responsive sidebars (left, right) with adaptive breakpoints. Reactive forms with real-time validation. Consistent color palette with light/dark theme compatible with multiple devices."
-                },
-                {
-                  title: "AI Chat Assistant with NestJS, Angular and OpenAI",
-                  description: "Implemented an in-app chat assistant (Asistente xtecharg) to support users with orders, shipments, payments and store FAQs. Backend: NestJS module with OpenAI API integration, prompt engineering and secure streaming responses. Frontend: Angular widget (floating button, modal, quick actions for Pedido, Envíos, Pago, Contacto), real-time message handling and UX aligned with the platform. End-to-end flow with typed DTOs and error handling."
-                }
-              ],
-              LEARNINGS: [
-                "Modular architecture of complex applications: separation of concerns, loose coupling, SOLID principles in production.",
-                "Design patterns in production: Strategy, Factory, Guard, Observer, Decorator, Repository.",
-                "NestJS advanced: modules, Guards, Interceptors, custom decorators, validation with class-validator.",
-                "TypeORM: complex entity relationships, optimized queries, migrations, connection pooling, strategic indexes.",
-                "Angular 19 Standalone API: modular architecture, standalone components, composition without NgModule.",
-                "NgRx state management: Actions, Reducers, Effects, memoized Selectors, DevTools debugging advanced.",
-                "Multi-payment integration: provider abstraction with Strategy Pattern, error handling, transaction reconciliation.",
-                "Multi-level security: OAuth2/Google API, JWT with refresh tokens, granular RBAC, input validation, HTTPS.",
-                "Testing: unit tests Jest with >80% coverage, integration tests, contract testing.",
-                "Responsive design: Angular Material, Tailwind CSS, mobile-first, accessibility (a11y), performance.",
-                "In-app AI chat assistant: NestJS + OpenAI API, Angular widget, streaming responses, prompt engineering."
-              ],
-              IMAGES: [
-                "assets/imgs/xtech/xtech_15.png",
-                "assets/imgs/xtech/xtech_14.png",
-                "assets/imgs/xtech/xtech_1.svg",
-                "assets/imgs/xtech/xtech_2.svg",
-                "assets/imgs/xtech/xtech_3.svg",
-                "assets/imgs/xtech/xtech_4.svg",
-                "assets/imgs/xtech/xtech_5.svg",
-                "assets/imgs/xtech/xtech_6.svg",
-                "assets/imgs/xtech/xtech_7.svg",
-                "assets/imgs/xtech/xtech_8.svg",
-                "assets/imgs/xtech/xtech_9.svg",
-                "assets/imgs/xtech/xtech_10.svg",
-                "assets/imgs/xtech/xtech_11.svg",
-                "assets/imgs/xtech/xtech_12.svg",
-                "assets/imgs/xtech/xtech_13.svg"
-              ],
-              TECHNOLOGIES: [
-                "Angular 19 Standalone",
-                "Angular Material",
-                "Tailwind CSS",
-                "Angular CDK (Drag & Drop)",
-                "RxJS & Angular Signals",
-                "NgRx with Effects and Selectors",
-                "NestJS",
-                "TypeORM",
-                "PostgreSQL",
-                "JWT Authentication",
-                "OAuth2/Google API Auth",
-                "Docker (Multi-stage builds)",
-                "Docker Compose",
-                "Dokploy",
-                "GitHub Actions CI/CD",
-                "Swagger/OpenAPI",
-                "Jest (Unit Testing)",
-                "TypeScript (Strict Mode)",
-                "Git",
-                "Google Cloud Platform",
-                "Google Cloud Storage",
-                "Google Cloud SQL",
-                "Mercado Pago API",
-                "CoinPayments Crypto API",
-                "OpenAI API",
-                "Cloudinary API"
-              ],
-              DURATION: "JUL 2025 — MAR 2026",
-              EMPLOYMENT_TYPE: "Part-Time",
-              LINKS: {
-                WEBSITE: "xtecharg.com",
-                LOGO: "assets/imgs/xtecharg.jpeg",
-                GITHUB: "https://github.com/xtecharg",
-                LINK: "https://xtecharg.com/"
-              }
-            }
-          },
           LOS_JAZMINES: {
-            DATE_FROM: "OCT 2024 – JUN 2025",
+            DATE_FROM: "OCT 2024 – DEC 2026",
             TITLE: "Lead Full-Stack Engineer · Los Jazmines",
-            PREVIEW: "Full-stack e-commerce & membership management platform featuring a real-time digital catalog, Mercado Pago multi-payment gateway integration with async webhooks, dynamic cart state management with Angular Signals, and administrative backoffice.",
-            DESCRIPTION: "Full-stack e-commerce & membership management platform featuring a real-time digital catalog, Mercado Pago multi-payment gateway integration with async webhooks, dynamic cart state management with Angular Signals, and administrative backoffice.",
+            PREVIEW: "Production e-commerce platform for Los Jazmines Florería (Tandil, AR). Scheduled delivery & store pickup with Google Maps, Mercado Pago Checkout Pro, AI support assistant, real-time notifications, and full sales backoffice.",
+            DESCRIPTION: "Production e-commerce platform for Los Jazmines Florería (Tandil, AR). Scheduled delivery & store pickup with Google Maps, Mercado Pago Checkout Pro, AI support assistant, real-time notifications, and full sales backoffice.",
             EMPLOYMENT_STATUS: "Freelance Professional",
-            LINKEDIN_LABEL: "Los Jazmines",
-            LINKEDIN_URL: "",
-            EXECUTIVE_SUMMARY: "E-commerce platform and specialized membership club. Built an end-to-end web system featuring NestJS + PostgreSQL on backend and Angular Standalone + Tailwind CSS on frontend. Implemented an interactive digital catalog with real-time stock sync, a reactive slide-over shopping cart using Angular Signals and RxJS, Mercado Pago payment checkout with automated webhooks, member verification module, and an administrative backoffice.",
-            KEY_FEATURES: "Interactive Digital Catalog with Dynamic Filters · Real-time Reactive Cart & Multi-step Checkout · Mercado Pago Integrated Payment Gateway (OAuth2 + Async Webhooks) · Member Access & Management · Backoffice Dashboard for Inventory, Orders & Member Auditing · Isolated Development Environment & Custom Botanical Design System · Modern Glassmorphism UI with Angular Material & Tailwind CSS",
-            TECHNICAL_ARCHITECTURE: "Backend: NestJS with TypeScript, PostgreSQL + TypeORM, Mercado Pago Payment Strategy & Async Webhooks, Bcrypt Authentication, modular architecture. Frontend: Angular Standalone, Signals, RxJS, Angular Material & Tailwind CSS. Infrastructure: Docker Compose, isolated local dev environment.",
-            METRICS: "Real-time stock and order status synchronization. API request response latency < 100ms. 100% reactive state management with Signals.",
+            LINKEDIN_LABEL: "losjazminesarg.com",
+            LINKEDIN_URL: "https://losjazminesarg.com",
+            EXECUTIVE_SUMMARY: "Lead Full-Stack Engineer for Los Jazmines Florería (losjazminesarg.com), a production floral e-commerce platform built with Angular 21 Standalone + SSR and NestJS 11 + PostgreSQL. Designed and built the storefront (occasion-based catalog, product care guides, reactive cart & coupons), multi-step checkout (scheduled delivery slots in Tandil or store pickup with embedded Google Maps and WhatsApp notifications), hybrid Mercado Pago + manual payments, AI support chat (OpenAI API with rate limiting), and a comprehensive administrative backoffice.",
+            KEY_FEATURES: "Occasion-based Catalog & Product Care Guides · Reactive Cart & Discount Coupons · Multi-Step Checkout (Scheduled Date/Time Delivery & Store Pickup with Google Maps) · WhatsApp Order Alerts · Hybrid Payments (Mercado Pago Checkout Pro + Webhooks, Transfer & Cash) · In-App AI Support Assistant (OpenAI API + DB Context + Rate Limiting) · Real-Time Notifications (WebSockets/NTFY) & SendGrid Transactional Emails · Loyalty Program, Promotional Benefits & Live Raffles · PDF Invoicing & Barcode Generation · Sales Analytics, Expenses, Returns & Reviews Backoffice",
+            TECHNICAL_ARCHITECTURE: "Frontend: Angular 21 Standalone + SSR (Express), NgRx (Store, Effects, Signals), Angular Material/CDK, Tailwind CSS, @angular/google-maps, Chart.js / ngx-charts, Swiper, Google OAuth. Backend: NestJS 11 + TypeScript, 20+ modular domain modules, PostgreSQL + TypeORM (migrations), JWT + Google OAuth2, Mercado Pago SDK + Webhooks, OpenAI API, Socket.IO WebSockets, SendGrid/Nodemailer, Cloudinary/GCS, PDFMake, ExcelJS, Sharp. Infrastructure: Docker, Docker Compose, Dokploy & custom Nginx multi-environment builds.",
+            METRICS: "Live production floral e-commerce at losjazminesarg.com. 20+ modular NestJS backend modules, full SSR storefront, rate-limited AI support (10 req/min per IP), real-time order & notification synchronization.",
             DETAILED_PAGE: {
               ROLE_AND_RESPONSIBILITIES: {
-                DESCRIPTION: "Architected and built the complete platform solution from scratch: relational database modeling in PostgreSQL using TypeORM, modular REST API services in NestJS, security and bcrypt password hashing workflows, and Mercado Pago checkout integration. On the frontend, engineered an intuitive user experience with Angular Standalone, Signals for high-performance reactive state, and a custom botanical design system."
+                DESCRIPTION: "End-to-end technical leadership and full-stack engineering of the Los Jazmines Florería platform:\n• Storefront & Checkout (Angular 21 SSR + NgRx): Built the occasion-based catalog, product detail with flower care guides, reactive cart with discount codes, and multi-step checkout supporting scheduled date/time deliveries in Tandil, store pickup with embedded Google Maps, and WhatsApp notification fields.\n• Hybrid Payments (Mercado Pago & Manual Flows): Implemented Mercado Pago Checkout Pro preference creation and asynchronous webhook reconciliation alongside bank transfer and cash-on-delivery confirmation workflows.\n• Backend Architecture (NestJS 11 + PostgreSQL): Modeled 20+ domain modules with TypeORM migrations covering products, orders, payments, users, favorites, reviews, coupons, loyalty, promotional benefits, raffles, expenses, invoicing (PDFMake + barcodes), and sales analytics.\n• AI Support & Real-Time Notifications: Integrated an OpenAI-powered support widget with dynamic DB-driven context (FAQs, store hours, location) and IP rate limiting, plus SendGrid transactional emails and WebSockets/NTFY notifications.\n• Deployment & Multi-Environment DevOps: Containerized frontend and backend with Docker/Compose, custom Nginx configuration, and multi-environment production builds deployed on Dokploy."
               },
               PROJECT_DESCRIPTION: {
-                DESCRIPTION: "Los Jazmines is an e-commerce platform and private membership club. It offers an end-to-end fluid experience for registered users to browse product categories, manage active memberships, process secure online payments via Mercado Pago, and monitor order fulfillment in real time."
+                DESCRIPTION: "Los Jazmines (losjazminesarg.com) is a production online flower shop serving Tandil, Buenos Aires. It lets customers browse arrangements by occasion, apply discount coupons, schedule exact delivery dates and time windows or select free store pickup on an interactive Google Map, pay securely via Mercado Pago, track order status with WhatsApp/email updates, and ask questions through an AI support assistant. Behind the storefront sits a complete backoffice for orders, returns, inventory, loyalty programs, live raffles, expenses, PDF invoicing, and sales analytics."
               },
               CHALLENGES: [
                 {
-                  title: "Mercado Pago Strategy Integration & Webhooks Synchronization",
-                  description: "Designed a secure payment workflow with Mercado Pago API using OAuth2 credentials. Implemented asynchronous webhook handlers to automatically receive transaction status updates and reflect order transitions reactively in PostgreSQL without manual admin intervention."
+                  title: "Multi-Modal Checkout with Scheduled Delivery & Google Maps",
+                  description: "Designed a flexible checkout flow supporting two fulfillment modes: free home delivery in Tandil with scheduled date/time windows and recipient details, or in-store pickup displaying branch hours, WhatsApp alerts, and an embedded Google Maps view with direct directions."
                 },
                 {
-                  title: "High-Performance Reactive Cart with Angular Signals & RxJS",
-                  description: "Engineered global reactive state management combining Angular Signals and RxJS subjects. This ensured zero-latency synchronization across the slide-over cart, product detail views, stock indicators, and multi-step checkout."
+                  title: "Hybrid Payment Architecture (Mercado Pago + Manual Methods)",
+                  description: "Implemented Checkout Pro preference generation and asynchronous webhook reconciliation for Mercado Pago alongside bank transfer and cash flows, keeping order states consistent across PostgreSQL without manual double-entry."
                 },
                 {
-                  title: "Custom Botanical UI/UX & Design System Architecture",
-                  description: "Refactored the initial UI from generic styles to a refined botanical design system using Tailwind CSS and SCSS. Developed a cohesive palette with Deep Forest Green (#1F3526), Botanical Emerald (#2F7A4B), and Jasmine Pink (#F5B7C4) accents, paired with glassmorphism modals and Playfair Display typography."
+                  title: "Secure AI Support Assistant with Dynamic Store Context",
+                  description: "Built a NestJS support module backed by OpenAI API where prompts and API keys stay strictly server-side. Enforced IP rate limiting (10 req/min), input sanitization, and a SupportContextBuilder that injects live FAQs, schedules, location, and policy rules from PostgreSQL."
                 },
                 {
-                  title: "Member Security & Granular Access Governance",
-                  description: "Implemented custom authorization guards and relational database schemas to manage member credentials, RBAC security roles, and granular administrative controls for membership renewals."
+                  title: "Multi-Channel Order Notifications (Email, WebSockets & NTFY)",
+                  description: "Coordinated order status notifications across SendGrid transactional emails, real-time WebSocket updates, and NTFY push alerts to keep both customers and store staff informed throughout fulfillment."
+                },
+                {
+                  title: "Full Operational Backoffice & PDF Invoicing",
+                  description: "Engineered 18+ admin modules in Angular Material and Chart.js/ngx-charts covering sales analytics, orders, returns, discount codes, loyalty rewards, live raffles, expenses, reviews, and server-side PDF invoice generation with barcodes using PDFMake and jsbarcode."
+                },
+                {
+                  title: "Angular 21 SSR Storefront & Botanical Design System",
+                  description: "Structured a standalone Angular 21 application with Server-Side Rendering, NgRx state management, and Signals for responsive performance and SEO, paired with a tailored botanical palette and Playfair Display typography in Tailwind CSS."
                 }
               ],
               LEARNINGS: [
-                "End-to-end architecture of specialized e-commerce platforms with membership access controls.",
-                "Production-grade payment gateway integration (Mercado Pago API) with async webhooks.",
-                "Reactive frontend state management leveraging modern Angular Signals and RxJS.",
-                "Design system creation and glassmorphism UI/UX refinement for brand-driven web applications."
+                "End-to-end engineering and operation of a real production e-commerce business with local logistics constraints.",
+                "Combining Mercado Pago Checkout Pro webhooks with manual payment verification workflows safely.",
+                "Deploying server-side AI assistants with strict security boundaries, rate limiting, and DB-backed context.",
+                "Integrating Google Maps, WhatsApp order flows, SendGrid emails, and WebSockets/NTFY into one coherent UX.",
+                "Building comprehensive operational tooling: sales analytics, loyalty/raffles, expenses, and PDF invoicing."
               ],
               IMAGES: [
                 "assets/imgs/losjazmines/jazmines_main.png",
@@ -401,25 +289,36 @@ export class TranslationService {
                 "assets/imgs/losjazmines/jazmines_13.svg"
               ],
               TECHNOLOGIES: [
-                "Angular Standalone",
-                "Angular Material",
+                "Angular 21 Standalone",
+                "Angular SSR",
+                "NgRx (Store, Effects & Signals)",
+                "Angular Material & CDK",
                 "Tailwind CSS",
-                "NestJS",
+                "NestJS 11",
                 "PostgreSQL",
-                "TypeORM",
+                "TypeORM (Migrations)",
                 "Mercado Pago API",
-                "RxJS & Angular Signals",
-                "Docker Compose",
-                "Bcrypt",
+                "Google Maps API",
+                "Google OAuth2 & JWT",
+                "OpenAI API",
+                "WebSockets (Socket.IO)",
+                "NTFY Notifications",
+                "SendGrid / Nodemailer",
+                "Cloudinary & GCS",
+                "PDFMake & jsbarcode",
+                "Chart.js & ngx-charts",
+                "ExcelJS & Sharp",
+                "Docker & Compose",
+                "Dokploy & Nginx",
                 "TypeScript"
               ],
-              DURATION: "OCT 2024 — JUN 2025",
-              EMPLOYMENT_TYPE: "Freelance Professional",
+              DURATION: "OCT 2024 — DEC 2026",
+              EMPLOYMENT_TYPE: "Freelance",
               LINKS: {
-                WEBSITE: "Los Jazmines",
-                LOGO: "assets/imgs/losjazmines/los_jazmines_text_logo.svg",
+                WEBSITE: "losjazminesarg.com",
+                LOGO: "assets/imgs/losjazmines/LJ_logo.svg",
                 GITHUB: "",
-                LINK: ""
+                LINK: "https://losjazminesarg.com"
               }
             }
           }
@@ -555,6 +454,118 @@ export class TranslationService {
                 GITHUB_FRONTEND: "https://github.com/Luca-Mendoza/Frontend-meang-online-shop",
                 GITHUB_BACKEND: "https://github.com/Luca-Mendoza/Backend-meang-online-shop",
                 LINK: "https://luca-mendoza.github.io/Frontend-meang-online-shop/#/"
+              }
+            }
+          },
+          XTECH: {
+            TITLE: "Lead Full-Stack Engineer · XTECHARG",
+            DESCRIPTION: "Technical leadership and end-to-end development of high-performance B2B SaaS platform. Modular architecture, payment gateways, AI chat assistant, and advanced store configuration.",
+            DETAILED_PAGE: {
+              ROLE_AND_RESPONSIBILITIES: {
+                DESCRIPTION: "As Lead Full-Stack Engineer, I architected and implemented the entire platform from scratch using NestJS and Angular Standalone. Led technical decision-making, system design, database modeling in PostgreSQL with TypeORM, admin backoffice engineering, crypto/fiat payment integrations, security protocols, and CI/CD pipelines with Docker and Dokploy."
+              },
+              PROJECT_DESCRIPTION: {
+                DESCRIPTION: "XTECHARG is a comprehensive B2B SaaS and enterprise e-commerce platform. Features a powerful administration backoffice for managing interactive banners (image/video support), category & tag hierarchies with drag-and-drop ordering, flexible coupon & promotion engines (wallet credit, raffle tickets, point multipliers), loyalty programs, automated PDF invoicing, order workflow control, and AI chatbot support."
+              },
+              CHALLENGES: [
+                {
+                  title: "Scalable Modular Architecture from Scratch",
+                  description: "Designed 15+ independent NestJS modules, each responsible for a specific business domain. Each module encapsulates TypeORM entities, controllers, services, DTOs, and validators. Implemented custom Guards (@RoleProtected, @Public) and decorators for granular role-based authorization (RBAC). Modules communicate through injected services, enabling scalability and reusability without coupling. Challenge: maintaining loose coupling while scaling horizontally without circular dependencies."
+                },
+                {
+                  title: "Strategy Pattern for Multiple Payment Providers",
+                  description: "Implemented the Strategy pattern in PaymentsService abstracting multiple payment providers (Mercado Pago, CoinPayments, transfers, future integrations). Each provider implements a common interface with methods: createPayment(), processPayment(), cancelPayment(). Service maps providers in a Map<PaymentMethod, PaymentProvider>. Allows adding new payment methods without modifying existing logic, following SOLID principles."
+                },
+                {
+                  title: "Advanced Authentication: OAuth2 + JWT + Custom Guards",
+                  description: "Implemented robust authentication system with multiple strategies: OAuth2 Google, JWT local, refresh tokens. Refresh tokens stored in httpOnly cookies. Created custom Guards: JwtAuthGuard for token validation, UserRoleGuard for role-based authorization, @RoleProtected decorator for specifying required roles. Each endpoint automatically validates authentication and authorization. JWT tokens include user claims, roles, permissions with automatic expiration and rotation."
+                },
+                {
+                  title: "NgRx State Management with Complex Effects and Selectors",
+                  description: "Implemented NgRx store with multiple feature states: leftSidebar, rightSidebar, stepper, currentUser, favorites, order, leftSidebarFilters. Each feature has Actions, Reducers, memoized Selectors, and Effects. Used Custom Middleware for complex logic between actions. Memoized Selectors prevent unnecessary renders. Effects handle asynchronous HTTP calls and chained actions. Result: predictable state, easy Redux DevTools debugging, optimized performance."
+                },
+                {
+                  title: "Server-Side Rendering (SSR) for SEO and Performance",
+                  description: "Configured Angular 19 SSR to render components on server before sending to client. Improves SEO (crawlers get complete HTML), LCP (Largest Contentful Paint), and initial experience. Implemented correct NgRx state hydration on server. Configured Angular Platform Server, custom Express server, and server-side lazy loading. Assets pre-loaded and precompiled on server. Result: initial load time reduced ~60%, better SEO ranking, LCP <2.1s."
+                },
+                {
+                  title: "Typed Communication with HTTP Interceptors and Error Handling",
+                  description: "Created HTTP layer service with strict TypeScript types. Implemented custom HttpInterceptor that: 1) Attaches JWT token to headers, 2) Handles errors with retry logic, 3) Transforms HTTP errors to user-friendly messages. Services define typed interfaces for each response. Implemented centralized error handling with try-catch in Effects, mapping HTTP errors to Redux actions. Result: type-safe code, better debugging, consistent user experience."
+                },
+                {
+                  title: "Responsive UI with Angular Material + Tailwind + Animations",
+                  description: "Designed reusable components using Angular Material + Tailwind CSS. Material provides accessible components (buttons, forms, tables, dialogs). Tailwind CSS customizes styles with utility classes. Implemented custom Angular animations (expandCollapse, slide, zoom) for smooth transitions. Responsive sidebars (left, right) with adaptive breakpoints. Reactive forms with real-time validation. Consistent color palette with light/dark theme compatible with multiple devices."
+                },
+                {
+                  title: "AI Chat Assistant with NestJS, Angular and OpenAI",
+                  description: "Implemented an in-app chat assistant (Asistente xtecharg) to support users with orders, shipments, payments and store FAQs. Backend: NestJS module with OpenAI API integration, prompt engineering and secure streaming responses. Frontend: Angular widget (floating button, modal, quick actions for Pedido, Envíos, Pago, Contacto), real-time message handling and UX aligned with the platform. End-to-end flow with typed DTOs and error handling."
+                }
+              ],
+              LEARNINGS: [
+                "Modular architecture of complex applications: separation of concerns, loose coupling, SOLID principles in production.",
+                "Design patterns in production: Strategy, Factory, Guard, Observer, Decorator, Repository.",
+                "NestJS advanced: modules, Guards, Interceptors, custom decorators, validation with class-validator.",
+                "TypeORM: complex entity relationships, optimized queries, migrations, connection pooling, strategic indexes.",
+                "Angular 19 Standalone API: modular architecture, standalone components, composition without NgModule.",
+                "NgRx state management: Actions, Reducers, Effects, memoized Selectors, DevTools debugging advanced.",
+                "Multi-payment integration: provider abstraction with Strategy Pattern, error handling, transaction reconciliation.",
+                "Multi-level security: OAuth2/Google API, JWT with refresh tokens, granular RBAC, input validation, HTTPS.",
+                "Testing: unit tests Jest with >80% coverage, integration tests, contract testing.",
+                "Responsive design: Angular Material, Tailwind CSS, mobile-first, accessibility (a11y), performance.",
+                "In-app AI chat assistant: NestJS + OpenAI API, Angular widget, streaming responses, prompt engineering."
+              ],
+              IMAGES: [
+                "assets/imgs/xtech/xtech_15.png",
+                "assets/imgs/xtech/xtech_14.png",
+                "assets/imgs/xtech/xtech_1.svg",
+                "assets/imgs/xtech/xtech_2.svg",
+                "assets/imgs/xtech/xtech_3.svg",
+                "assets/imgs/xtech/xtech_4.svg",
+                "assets/imgs/xtech/xtech_5.svg",
+                "assets/imgs/xtech/xtech_6.svg",
+                "assets/imgs/xtech/xtech_7.svg",
+                "assets/imgs/xtech/xtech_8.svg",
+                "assets/imgs/xtech/xtech_9.svg",
+                "assets/imgs/xtech/xtech_10.svg",
+                "assets/imgs/xtech/xtech_11.svg",
+                "assets/imgs/xtech/xtech_12.svg",
+                "assets/imgs/xtech/xtech_13.svg"
+              ],
+              TECHNOLOGIES: [
+                "Angular 19 Standalone",
+                "Angular Material",
+                "Tailwind CSS",
+                "Angular CDK (Drag & Drop)",
+                "RxJS & Angular Signals",
+                "NgRx with Effects and Selectors",
+                "NestJS",
+                "TypeORM",
+                "PostgreSQL",
+                "JWT Authentication",
+                "OAuth2/Google API Auth",
+                "Docker (Multi-stage builds)",
+                "Docker Compose",
+                "Dokploy",
+                "GitHub Actions CI/CD",
+                "Swagger/OpenAPI",
+                "Jest (Unit Testing)",
+                "TypeScript (Strict Mode)",
+                "Git",
+                "Google Cloud Platform",
+                "Google Cloud Storage",
+                "Google Cloud SQL",
+                "Mercado Pago API",
+                "CoinPayments Crypto API",
+                "OpenAI API",
+                "Cloudinary API"
+              ],
+              DURATION: "JUL 2025 — MAR 2026",
+              EMPLOYMENT_TYPE: "Part-Time",
+              LINKS: {
+                WEBSITE: "XTECHARG",
+                LOGO: "assets/imgs/xtecharg_bg.png",
+                GITHUB: "https://github.com/xtecharg",
+                LINK: ""
               }
             }
           }
@@ -763,163 +774,57 @@ export class TranslationService {
               }
             }
           },
-          XTECH: {
-            DATE_FROM: "JUL 2025 – MAR 2026",
-            TITLE: "Lead Full-Stack Engineer · XTECHARG",
-            PREVIEW: "Liderazgo técnico y desarrollo end-to-end de plataforma SaaS B2B e e-commerce de alto rendimiento. Arquitectura modular en 25+ servicios, configuración avanzada de tienda/banners multimedia, cupones multinivel, programa de fidelización, pagos pasarela múltiple y chatbot IA.",
-            DESCRIPTION: "Liderazgo técnico y desarrollo end-to-end de plataforma SaaS B2B e e-commerce de alto rendimiento. Arquitectura modular en 25+ servicios, configuración avanzada de tienda/banners multimedia, cupones multinivel, programa de fidelización, pagos pasarela múltiple y chatbot IA.",
-            EMPLOYMENT_STATUS: "Profesional independiente",
-            LINKEDIN_LABEL: "XTECHARG",
-            LINKEDIN_URL: "https://www.linkedin.com/company/xtecharg",
-            EXECUTIVE_SUMMARY: "Líder Técnico y Arquitecto Full-Stack de XTECHARG, una plataforma B2B SaaS y e-commerce escalable construida completamente desde cero (NestJS + Angular Standalone + PostgreSQL). Diseñé e implementé la arquitectura integral del sistema, el panel de administración backoffice (banners multimedia, categorías y etiquetas con drag-and-drop), motor flexible de cupones con beneficios dinámicos (descuentos %, créditos en billetera virtual, tickets de sorteos y multiplicadores de puntos), programa de fidelización, pasarelas de pago (MercadoPago y CoinPayments Crypto) y asistente conversacional in-app con IA (OpenAI API).",
-            KEY_FEATURES: "Panel de administración modular (Banners multimedia, Categorías, Tags con Drag&Drop) · Sistema avanzado de Cupones/Promociones (Descuentos %, Montos fijos, Créditos en Billetera, Tickets de Sorteo y Bonus de Puntos) · Programa de Puntos y Fidelización de Usuarios · Pasarela multi-pago (Mercado Pago, Crypto CoinPayments, Transferencias) · Asistente IA in-app (NestJS + OpenAI API con streaming) · Facturación electrónica con generación de PDF · Módulo de control de Gastos e Inversiones · Gestión completa de Pedidos, Devoluciones y Arrepentimientos · Dashboard de Analytics y Métricas · Control de acceso granular (RBAC) con OAuth2 + JWT · UI responsiva con Angular Material + Tailwind CSS",
-            TECHNICAL_ARCHITECTURE: "Backend: NestJS con TypeScript, PostgreSQL + TypeORM, OAuth2 + JWT (refresh tokens en httpOnly cookies), arquitectura en 25+ módulos de negocio independientes. Frontend: Angular Standalone, arquitectura reactiva con NgRx (Effects, Selectors memorizados, Signals), Angular Material + Tailwind CSS, CDK Drag&Drop. Base de Datos: PostgreSQL con TypeORM, optimización de queries, connection pooling e índices estratégicos. Infraestructura & DevOps: Containerización con Docker (multi-stage builds), Docker Compose, Dokploy, GitHub Actions CI/CD y Google Cloud Platform.",
-            METRICS: "Calidad de Código: >80% cobertura de tests en lógica crítica, 100% TypeScript strict mode, 0 errores ESLint. Escalabilidad: 1000+ usuarios simultáneos, 25+ módulos independientes backend, 60+ endpoints API REST/WebSockets.",
-            DETAILED_PAGE: {
-              ROLE_AND_RESPONSIBILITIES: {
-                DESCRIPTION: "Como Líder Técnico y Arquitecto Full-Stack, arquitecté e implementé la plataforma completa desde cero. Mis responsabilidades incluyeron la concepción de la arquitectura modular NestJS en el backend y Angular Standalone en el frontend, diseño del modelado relacional en PostgreSQL con TypeORM, desarrollo del backoffice de administración (banners multimedia, categorías, tags con drag & drop, cupones multinivel, fidelización, sorteos, gastos y órdenes), integración de pasarelas de pago cripto y tradicionales, implementación de seguridad multinivel y despliegue continuo con Docker y Dokploy."
-              },
-              PROJECT_DESCRIPTION: {
-                DESCRIPTION: "XTECHARG es una plataforma SaaS B2B que automatiza procesos empresariales y facilita transacciones comerciales. El sistema integra Angular 19 Standalone con NestJS, APIs REST para escalabilidad, PostgreSQL con indexación estratégica y optimización, y Docker/Dokploy para containerización y deployment. La plataforma integra pasarelas de pago (Mercado Pago, CoinPayments), implementa autenticación OAuth2/Google API con JWT, y proporciona logging integral. Toda la comunicación de datos utiliza HTTPS seguro con validación apropiada."
-              },
-              CHALLENGES: [
-                {
-                  title: "Arquitectura Modular Escalable desde Cero",
-                  description: "Diseñé 15+ módulos independientes en NestJS, cada uno responsable de un dominio de negocio específico. Cada módulo encapsula: entidades TypeORM, controladores, servicios, DTOs, y validadores. Implementé Guards personalizados (@RoleProtected, @Public) y decoradores para autorización granular basada en roles (RBAC). Los módulos se comunican a través de servicios inyectados, permitiendo escalabilidad y reutilización sin acoplamiento. Desafío: mantener bajo acoplamiento mientras se escala horizontalmente sin dependencias circulares."
-                },
-                {
-                  title: "Patrón Strategy para Múltiples Métodos de Pago",
-                  description: "Implementé el patrón Strategy en PaymentsService que abstrae múltiples proveedores de pago. Cada proveedor (MercadoPagoProvider, CoinPaymentsProvider, ManualPaymentProvider, TransferPaymentProvider) implementa la interfaz PaymentProvider con métodos: createPayment(), processPayment(), cancelPayment(). El servicio inyecta los proveedores y los mapea en un Map<PaymentMethod, PaymentProvider>. Esto permite agregar nuevos métodos de pago sin modificar la lógica existente, siguiendo SOLID principles."
-                },
-                {
-                  title: "Autenticación Avanzada: OAuth2 + JWT + Guards Personalizados",
-                  description: "Implementé un sistema de autenticación robusto con múltiples estrategias: OAuth2 Google, JWT local, refresh tokens. Los refresh tokens se almacenan en httpOnly cookies. Creé Guards personalizados: JwtAuthGuard para validar tokens, UserRoleGuard para autorización basada en roles, y decorador @RoleProtected que especifica roles requeridos. Cada endpoint valida automáticamente autenticación y autorización. Tokens JWT incluyen claims de usuario, roles, y permisos con expiración y rotación automática."
-                },
-                {
-                  title: "NgRx State Management con Complex Effects y Selectors",
-                  description: "Implementé NgRx store con múltiples feature states: leftSidebar, rightSidebar, stepper, currentUser, favorites, order, leftSidebarFilters. Cada feature tiene Actions, Reducers, Selectors memorizados, y Effects. Usé Custom Middleware para lógica compleja entre acciones. Los Selectors memorizados previenen renders innecesarios. Effects manejan llamadas HTTP asincrónicas y actions encadenadas. Resultado: state predictible, debugging fácil con Redux DevTools, rendimiento optimizado."
-                },
-                {
-                  title: "Comunicación Tipada con HTTP Interceptors y Error Handling",
-                  description: "Creé un servicio HTTP layer con tipos TypeScript estrictos. Implementé custom HttpInterceptor que: 1) Adjunta JWT token a headers, 2) Maneja errores con retry logic, 3) Transforma errores HTTP a mensajes amigables, 4) Carga automáticamente. Los servicios (@apis) definen interfaces tipadas para cada respuesta. Implementé error handling centralizado con try-catch en Effects, mapeo de errores HTTP a acciones Redux. Resultado: código type-safe, mejor debugging, experiencia de usuario consistente."
-                },
-                {
-                  title: "UI Responsiva con Angular Material + Tailwind + Animaciones",
-                  description: "Diseñé componentes reutilizables usando Angular Material + Tailwind CSS. Material proporciona componentes accesibles (buttons, forms, tables, dialogs). Tailwind CSS customiza estilos con utility classes. Implementé animaciones personalizadas Angular (expandCollapse, slide, zoom) para transiciones suaves. Sidebars responsivos (left, right) con breakpoints adaptables. Formularios reactivos con validación en tiempo real. Paleta de colores consistente con tema claro/oscuro compatible con múltiples dispositivos."
-                },
-                {
-                  title: "Asistente de chat con IA (NestJS, Angular y OpenAI)",
-                  description: "Implementé un asistente de chat in-app (Asistente xtecharg) para atender dudas sobre pedidos, envíos, pagos y la tienda. Backend: módulo NestJS con integración a OpenAI API, prompt engineering y respuestas en streaming seguras. Frontend: widget Angular (botón flotante, modal, acciones rápidas Pedido, Envíos, Pago, Contacto), manejo de mensajes en tiempo real y UX alineada con la plataforma. Flujo end-to-end con DTOs tipados y manejo de errores."
-                }
-              ],
-              LEARNINGS: [
-                "Arquitectura modular de aplicaciones complejas: separación de concerns, bajo acoplamiento, SOLID principles aplicados en producción.",
-                "Patrones de diseño en producción: Strategy, Factory, Guard, Observer, Decorator, Repository.",
-                "NestJS advanced: módulos, Guards, Interceptors, custom decorators, validación con class-validator.",
-                "TypeORM: relaciones de entidades complejas, queries optimizadas, migrations, conexión pooling, índices estratégicos.",
-                "Angular 19 Standalone API: arquitectura modular, standalone components, composición sin NgModule.",
-                "NgRx state management: Actions, Reducers, Effects, Selectors memorizados, DevTools debugging avanzado.",
-                "Multi-payment integration: abstracción de proveedores con Strategy Pattern, manejo de errores, reconciliación de transacciones.",
-                "Seguridad multinivel: OAuth2/Google API, JWT con refresh tokens, RBAC granular, validación de datos, HTTPS.",
-                "Asistente de chat con IA in-app: NestJS + OpenAI API, widget Angular, respuestas en streaming, prompt engineering."
-              ],
-              IMAGES: [
-                "assets/imgs/xtech/xtech_15.png",
-                "assets/imgs/xtech/xtech_14.png",
-                "assets/imgs/xtech/xtech_1.svg",
-                "assets/imgs/xtech/xtech_2.svg",
-                "assets/imgs/xtech/xtech_3.svg",
-                "assets/imgs/xtech/xtech_4.svg",
-                "assets/imgs/xtech/xtech_5.svg",
-                "assets/imgs/xtech/xtech_6.svg",
-                "assets/imgs/xtech/xtech_7.svg",
-                "assets/imgs/xtech/xtech_8.svg",
-                "assets/imgs/xtech/xtech_9.svg",
-                "assets/imgs/xtech/xtech_10.svg",
-                "assets/imgs/xtech/xtech_11.svg",
-                "assets/imgs/xtech/xtech_12.svg",
-                "assets/imgs/xtech/xtech_13.svg"
-              ],
-              TECHNOLOGIES: [
-                "Angular 19 Standalone",
-                "Angular Material",
-                "Tailwind CSS",
-                "Angular CDK (Drag & Drop)",
-                "RxJS & Angular Signals",
-                "NgRx con Effects y Selectors",
-                "NestJS 11",
-                "TypeORM",
-                "PostgreSQL 17",
-                "JWT Authentication",
-                "OAuth2/Google API Auth",
-                "Docker (Multi-stage builds)",
-                "Docker Compose",
-                "Dokploy",
-                "GitHub Actions CI/CD",
-                "Swagger/OpenAPI",
-                "Jest (Unit Testing)",
-                "TypeScript (Strict Mode)",
-                "Git",
-                "Google Cloud Platform",
-                "Google Cloud Storage",
-                "Google Cloud SQL",
-                "Mercado Pago API",
-                "CoinPayments API",
-                "OpenAI API",
-                "Cloudinary API"
-              ],
-              DURATION: "JUL 2025 — MAR 2026",
-              EMPLOYMENT_TYPE: "Tiempo Parcial",
-              LINKS: {
-                WEBSITE: "xtecharg.com",
-                LOGO: "assets/imgs/xtecharg.jpeg",
-                GITHUB: "https://github.com/xtecharg",
-                LINK: "https://xtecharg.com/"
-              }
-            }
-          },
           LOS_JAZMINES: {
-            DATE_FROM: "OCT 2024 – JUN 2025",
+            DATE_FROM: "OCT 2024 – DIC 2026",
             TITLE: "Lead Full-Stack Engineer · Los Jazmines",
-            PREVIEW: "Plataforma e-commerce Full-Stack y club de membresías con catálogo digital en tiempo real, pasarela de pago Mercado Pago con webhooks asincrónicos, estado reactivo del carrito con Angular Signals y panel administrativo.",
-            DESCRIPTION: "Plataforma e-commerce Full-Stack y club de membresías con catálogo digital en tiempo real, pasarela de pago Mercado Pago con webhooks asincrónicos, estado reactivo del carrito con Angular Signals y panel administrativo.",
+            PREVIEW: "Plataforma e-commerce en producción para Los Jazmines Florería (Tandil, AR). Envíos programados y retiro en sucursal con Google Maps, Mercado Pago Checkout Pro, asistente IA de soporte, notificaciones en tiempo real y backoffice integral de ventas.",
+            DESCRIPTION: "Plataforma e-commerce en producción para Los Jazmines Florería (Tandil, AR). Envíos programados y retiro en sucursal con Google Maps, Mercado Pago Checkout Pro, asistente IA de soporte, notificaciones en tiempo real y backoffice integral de ventas.",
             EMPLOYMENT_STATUS: "Profesional independiente",
-            LINKEDIN_LABEL: "Los Jazmines",
-            LINKEDIN_URL: "",
-            EXECUTIVE_SUMMARY: "Plataforma e-commerce B2C y club de membresías especializado. Solución end-to-end integrando NestJS + PostgreSQL en backend y Angular Standalone + Tailwind CSS en frontend. Desarrollé el catálogo digital interactivo con sincronización de inventario en tiempo real, carrito reactivo slide-over con Angular Signals y RxJS, checkout con Mercado Pago (OAuth2 + Webhooks automáticos), sistema de validación de socios y panel administrativo de control.",
-            KEY_FEATURES: "Catálogo interactivo con filtros dinámicos · Carrito reactivo slide-over y checkout multipaso · Pasarela integrada de pagos con Mercado Pago (OAuth2 + Webhooks asincrónicos) · Módulo de gestión integral de socios · Panel de administración backoffice para inventario, clientes y órdenes · Entorno de desarrollo aislado con puerto custom PostgreSQL y NestJS · Sistema de diseño botánico premium con Tailwind CSS y Glassmorphism UI",
-            TECHNICAL_ARCHITECTURE: "Backend: NestJS con TypeScript, PostgreSQL + TypeORM, estrategia de pagos Mercado Pago y Webhooks, seguridad Bcrypt, arquitectura modular. Frontend: Angular Standalone, Signals, RxJS, Angular Material y Tailwind CSS. Infraestructura: Docker Compose, puertos locales aislados, servidor privado.",
-            METRICS: "Sincronización en tiempo real de inventario y estados de pedido. Latencia en respuestas de API < 100ms. Estado 100% reactivo con Signals.",
+            LINKEDIN_LABEL: "losjazminesarg.com",
+            LINKEDIN_URL: "https://losjazminesarg.com",
+            EXECUTIVE_SUMMARY: "Lead Full-Stack Engineer en Los Jazmines Florería (losjazminesarg.com), una plataforma e-commerce floral en producción construida con Angular 21 Standalone + SSR y NestJS 11 + PostgreSQL. Diseñé y desarrollé la tienda online (catálogo por ocasión, recomendaciones de cuidado, carrito reactivo y cupones), checkout multipaso (envíos programados por fecha y horario en Tandil o retiro en sucursal con Google Maps embebido y alertas por WhatsApp), pagos híbridos con Mercado Pago y métodos manuales, asistente de soporte con IA (OpenAI API con rate limit) y un panel administrativo completo.",
+            KEY_FEATURES: "Catálogo por ocasión y guía de cuidados · Carrito reactivo con cupones de descuento · Checkout multipaso (envío con fecha/franja horaria o retiro en sucursal con Google Maps) · Alertas de pedido por WhatsApp · Pagos híbridos (Mercado Pago Checkout Pro + webhooks, transferencia y efectivo) · Asistente de soporte IA in-app (OpenAI API + contexto desde DB + rate limiting) · Notificaciones en tiempo real (WebSockets/NTFY) y emails con SendGrid · Programa de fidelización, beneficios promocionales y sorteos en vivo · Facturación PDF y códigos de barra · Backoffice con analítica de ventas, gastos, devoluciones y reseñas",
+            TECHNICAL_ARCHITECTURE: "Frontend: Angular 21 Standalone + SSR (Express), NgRx (Store, Effects, Signals), Angular Material/CDK, Tailwind CSS, @angular/google-maps, Chart.js / ngx-charts, Swiper y Google OAuth. Backend: NestJS 11 + TypeScript con 20+ módulos de dominio, PostgreSQL + TypeORM (migraciones), JWT + Google OAuth2, SDK Mercado Pago + webhooks, OpenAI API, WebSockets (Socket.IO), SendGrid/Nodemailer, Cloudinary/GCS, PDFMake, ExcelJS y Sharp. Infraestructura: Docker, Docker Compose, Dokploy y Nginx custom multi-ambiente.",
+            METRICS: "E-commerce floral real en producción en losjazminesarg.com. 20+ módulos NestJS independientes, storefront SSR, asistente IA con límite de 10 req/min por IP y sincronización de pedidos y notificaciones en tiempo real.",
             DETAILED_PAGE: {
               ROLE_AND_RESPONSIBILITIES: {
-                DESCRIPTION: "Arquitectura y desarrollo completo de punto a punto: modelado de base de datos relacional PostgreSQL con TypeORM, servicios API REST modulares en NestJS, lógica de hashing de contraseñas con bcrypt, e integración con Mercado Pago. En frontend, interfaz adaptativa con Angular Standalone, Signals para estado reactivo sin latencia y un sistema de diseño botánico a medida."
+                DESCRIPTION: "Liderazgo técnico y desarrollo full-stack end-to-end de la plataforma Los Jazmines Florería:\n• Tienda y Checkout (Angular 21 SSR + NgRx): Desarrollo del catálogo por ocasión, detalle de producto con recomendaciones de cuidado, carrito reactivo con cupones y checkout multipaso con envío programado en Tandil, retiro en sucursal con Google Maps embebido y campo WhatsApp para seguimiento.\n• Pagos Híbridos (Mercado Pago y Manuales): Implementación de Checkout Pro con generación de preferencias y reconciliación asincrónica vía webhooks, junto a flujos de confirmación manual por transferencia bancaria y efectivo.\n• Arquitectura Backend (NestJS 11 + PostgreSQL): Modelado de 20+ módulos de negocio con migraciones TypeORM abarcando productos, órdenes, pagos, usuarios, favoritos, reseñas, cupones, fidelización, beneficios promocionales, sorteos, gastos, facturación (PDFMake + códigos de barra) y analítica de ventas.\n• Asistente IA y Notificaciones en Tiempo Real: Integración de chat de soporte con OpenAI API alimentado por contexto dinámico desde DB (FAQs, horarios, ubicación) y rate limiting por IP, sumado a emails transaccionales con SendGrid y alertas WebSockets/NTFY.\n• Despliegue y DevOps Multi-Ambiente: Containerización con Docker/Compose, configuración Nginx custom y builds multi-ambiente desplegados en Dokploy."
               },
               PROJECT_DESCRIPTION: {
-                DESCRIPTION: "Los Jazmines es una plataforma e-commerce de membresías y catálogo especializado. Ofrece una experiencia fluida e intuitiva para que usuarios registrados exploren categorías de productos, gestionen membresías activas, procesen pagos seguros a través de Mercado Pago y hagan seguimiento del estado de sus órdenes en tiempo real."
+                DESCRIPTION: "Los Jazmines (losjazminesarg.com) es una florería online en producción que opera en Tandil, Buenos Aires. Permite explorar arreglos por ocasión, aplicar cupones de descuento, programar fecha y franja horaria de envío o elegir retiro gratuito en sucursal desde un mapa interactivo de Google Maps, abonar con Mercado Pago, recibir seguimiento por WhatsApp/email y consultar dudas mediante un asistente de soporte con IA. Detrás de la tienda funciona un backoffice completo para gestión de pedidos, devoluciones, inventario, fidelización, sorteos en vivo, gastos, facturación PDF y analítica de ventas."
               },
               CHALLENGES: [
                 {
-                  title: "Integración Completa con Mercado Pago y Webhooks Asincrónicos",
-                  description: "Diseño e implementación del flujo seguro de pagos con la API de Mercado Pago utilizando OAuth2. Se configuraron controladores de webhooks asincrónicos para procesar notificaciones de estados de transacción y reflejar los cambios de órdenes de manera reactiva en PostgreSQL sin intervención manual."
+                  title: "Checkout Multimodal con Envío Programado y Google Maps",
+                  description: "Diseño de un flujo flexible con dos modalidades de entrega: envío a domicilio sin cargo en Tandil con fecha, franja horaria y datos del destinatario, o retiro en sucursal mostrando horarios de atención, avisos por WhatsApp y un mapa embebido de Google Maps con acceso directo a indicaciones."
                 },
                 {
-                  title: "Arquitectura Reactiva del Carrito con Angular Signals y RxJS",
-                  description: "Implementación del manejo de estado global combinando Signals de Angular y RxJS. Esto garantizó una sincronización sin latencia entre el carrito flotante slide-over, la vista de detalle de productos, los indicadores de stock y la pantalla de checkout."
+                  title: "Sistema Híbrido de Pagos (Mercado Pago + Métodos Manuales)",
+                  description: "Implementación de Checkout Pro con preferencias de pago y conciliación asincrónica vía webhooks para Mercado Pago, coexistiendo con transferencia bancaria y efectivo para mantener estados de orden consistentes en PostgreSQL."
                 },
                 {
-                  title: "Sistema de Diseño Botánico UI/UX & Refinamiento Estético",
-                  description: "Refactorización del sistema de estilos predeterminado hacia un diseño botánico profesional usando Tailwind CSS y SCSS. Integración de una paleta refinada en Verde Bosque (#1F3526), Verde Botánico (#2F7A4B) y Rosa Jazmín (#F5B7C4), con modales en glassmorphism y tipografía elegante Playfair Display."
+                  title: "Asistente de Soporte IA Seguro con Contexto Dinámico",
+                  description: "Desarrollo del módulo de soporte en NestJS integrado con OpenAI API manteniendo prompts y API keys exclusivamente en el servidor. Incluye rate limiting por IP (10 req/min), sanitización de entradas y un SupportContextBuilder que inyecta FAQs, horarios, ubicación y políticas desde PostgreSQL."
                 },
                 {
-                  title: "Gestión de Seguridad y Control de Acceso de Socios",
-                  description: "Creación de guards de autorización y tablas relacionales para gestionar credenciales de socios, roles de acceso y el control administrativo de renovaciones de membresías."
+                  title: "Notificaciones Multicanal (Email, WebSockets y NTFY)",
+                  description: "Orquestación de alertas de estado de pedidos a través de emails transaccionales (SendGrid), actualizaciones en tiempo real por WebSockets y notificaciones push vía NTFY para clientes y operación interna."
+                },
+                {
+                  title: "Backoffice Operativo Integral y Facturación PDF",
+                  description: "Construcción de 18+ secciones administrativas con Angular Material y Chart.js/ngx-charts cubriendo análisis de ventas, pedidos, devoluciones, cupones, fidelización, sorteos en vivo, gastos, reseñas y generación de comprobantes PDF con códigos de barra (PDFMake + jsbarcode)."
+                },
+                {
+                  title: "Storefront Angular 21 SSR y Sistema de Diseño Botánico",
+                  description: "Arquitectura standalone en Angular 21 con Server-Side Rendering, NgRx y Signals para SEO y rendimiento, combinada con una identidad visual botánica y tipografía Playfair Display en Tailwind CSS."
                 }
               ],
               LEARNINGS: [
-                "Arquitectura end-to-end de plataformas e-commerce con gestión de miembros y control de acceso.",
-                "Integración de pasarelas de pago a nivel producción (Mercado Pago API) con verificación por webhooks.",
-                "Manejo de estado reactivo moderno en Angular utilizando Signals y RxJS.",
-                "Creación de sistemas de diseño botánicos y modales glassmorphism orientados a marcas premium."
+                "Desarrollo y operación end-to-end de un e-commerce real en producción con logística local programada.",
+                "Integración segura de webhooks de Mercado Pago Checkout Pro junto a flujos de confirmación manual.",
+                "Implementación de asistentes IA server-side con límites de uso, sanitización y contexto dinámico desde DB.",
+                "Integración unificada de Google Maps, alertas WhatsApp, SendGrid y notificaciones WebSockets/NTFY.",
+                "Construcción de herramientas operativas completas: analítica de ventas, fidelización, sorteos, gastos y facturación PDF."
               ],
               IMAGES: [
                 "assets/imgs/losjazmines/jazmines_main.png",
@@ -938,25 +843,36 @@ export class TranslationService {
                 "assets/imgs/losjazmines/jazmines_13.svg"
               ],
               TECHNOLOGIES: [
-                "Angular Standalone",
-                "Angular Material",
+                "Angular 21 Standalone",
+                "Angular SSR",
+                "NgRx (Store, Effects & Signals)",
+                "Angular Material & CDK",
                 "Tailwind CSS",
-                "NestJS",
+                "NestJS 11",
                 "PostgreSQL",
-                "TypeORM",
+                "TypeORM (Migraciones)",
                 "Mercado Pago API",
-                "RxJS & Angular Signals",
-                "Docker Compose",
-                "Bcrypt",
+                "Google Maps API",
+                "Google OAuth2 & JWT",
+                "OpenAI API",
+                "WebSockets (Socket.IO)",
+                "Notificaciones NTFY",
+                "SendGrid / Nodemailer",
+                "Cloudinary & GCS",
+                "PDFMake & jsbarcode",
+                "Chart.js & ngx-charts",
+                "ExcelJS & Sharp",
+                "Docker & Compose",
+                "Dokploy & Nginx",
                 "TypeScript"
               ],
-              DURATION: "OCT 2024 — JUN 2025",
-              EMPLOYMENT_TYPE: "Profesional independiente",
+              DURATION: "OCT 2024 — DIC 2026",
+              EMPLOYMENT_TYPE: "Independiente",
               LINKS: {
-                WEBSITE: "Los Jazmines",
-                LOGO: "assets/imgs/losjazmines/los_jazmines_text_logo.svg",
+                WEBSITE: "losjazminesarg.com",
+                LOGO: "assets/imgs/losjazmines/LJ_logo.svg",
                 GITHUB: "",
-                LINK: ""
+                LINK: "https://losjazminesarg.com"
               }
             }
           }
@@ -1092,6 +1008,112 @@ export class TranslationService {
                 GITHUB_FRONTEND: "https://github.com/Luca-Mendoza/Frontend-meang-online-shop",
                 GITHUB_BACKEND: "https://github.com/Luca-Mendoza/Backend-meang-online-shop",
                 LINK: "https://luca-mendoza.github.io/Frontend-meang-online-shop/#/"
+              }
+            }
+          },
+          XTECH: {
+            TITLE: "Lead Full-Stack Engineer · XTECHARG",
+            DESCRIPTION: "Liderazgo técnico y desarrollo end-to-end de plataforma SaaS B2B e e-commerce de alto rendimiento. Arquitectura modular en 25+ servicios, configuración avanzada de tienda/banners multimedia, cupones multinivel, programa de fidelización, pagos pasarela múltiple y chatbot IA.",
+            DETAILED_PAGE: {
+              ROLE_AND_RESPONSIBILITIES: {
+                DESCRIPTION: "Como Líder Técnico y Arquitecto Full-Stack, arquitecté e implementé la plataforma completa desde cero. Mis responsabilidades incluyeron la concepción de la arquitectura modular NestJS en el backend y Angular Standalone en el frontend, diseño del modelado relacional en PostgreSQL con TypeORM, desarrollo del backoffice de administración (banners multimedia, categorías, tags con drag & drop, cupones multinivel, fidelización, sorteos, gastos y órdenes), integración de pasarelas de pago cripto y tradicionales, implementación de seguridad multinivel y despliegue continuo con Docker y Dokploy."
+              },
+              PROJECT_DESCRIPTION: {
+                DESCRIPTION: "XTECHARG es una plataforma SaaS B2B que automatiza procesos empresariales y facilita transacciones comerciales. El sistema integra Angular 19 Standalone con NestJS, APIs REST para escalabilidad, PostgreSQL con indexación estratégica y optimización, y Docker/Dokploy para containerización y deployment. La plataforma integra pasarelas de pago (Mercado Pago, CoinPayments), implementa autenticación OAuth2/Google API con JWT, y proporciona logging integral. Toda la comunicación de datos utiliza HTTPS seguro con validación apropiada."
+              },
+              CHALLENGES: [
+                {
+                  title: "Arquitectura Modular Escalable desde Cero",
+                  description: "Diseñé 15+ módulos independientes en NestJS, cada uno responsable de un dominio de negocio específico. Cada módulo encapsula: entidades TypeORM, controladores, servicios, DTOs, y validadores. Implementé Guards personalizados (@RoleProtected, @Public) y decoradores para autorización granular basada en roles (RBAC). Los módulos se comunican a través de servicios inyectados, permitiendo escalabilidad y reutilización sin acoplamiento. Desafío: mantener bajo acoplamiento mientras se escala horizontalmente sin dependencias circulares."
+                },
+                {
+                  title: "Patrón Strategy para Múltiples Métodos de Pago",
+                  description: "Implementé el patrón Strategy en PaymentsService que abstrae múltiples proveedores de pago. Cada proveedor (MercadoPagoProvider, CoinPaymentsProvider, ManualPaymentProvider, TransferPaymentProvider) implementa la interfaz PaymentProvider con métodos: createPayment(), processPayment(), cancelPayment(). El servicio inyecta los proveedores y los mapea en un Map<PaymentMethod, PaymentProvider>. Esto permite agregar nuevos métodos de pago sin modificar la lógica existente, siguiendo SOLID principles."
+                },
+                {
+                  title: "Autenticación Avanzada: OAuth2 + JWT + Guards Personalizados",
+                  description: "Implementé un sistema de autenticación robusto con múltiples estrategias: OAuth2 Google, JWT local, refresh tokens. Los refresh tokens se almacenan en httpOnly cookies. Creé Guards personalizados: JwtAuthGuard para validar tokens, UserRoleGuard para autorización basada en roles, y decorador @RoleProtected que especifica roles requeridos. Cada endpoint valida automáticamente autenticación y autorización. Tokens JWT incluyen claims de usuario, roles, y permisos con expiración y rotación automática."
+                },
+                {
+                  title: "NgRx State Management con Complex Effects y Selectors",
+                  description: "Implementé NgRx store con múltiples feature states: leftSidebar, rightSidebar, stepper, currentUser, favorites, order, leftSidebarFilters. Cada feature tiene Actions, Reducers, Selectors memorizados, y Effects. Usé Custom Middleware para lógica compleja entre acciones. Los Selectors memorizados previenen renders innecesarios. Effects manejan llamadas HTTP asincrónicas y actions encadenadas. Resultado: state predictible, debugging fácil con Redux DevTools, rendimiento optimizado."
+                },
+                {
+                  title: "Comunicación Tipada con HTTP Interceptors y Error Handling",
+                  description: "Creé un servicio HTTP layer con tipos TypeScript estrictos. Implementé custom HttpInterceptor que: 1) Adjunta JWT token a headers, 2) Maneja errores con retry logic, 3) Transforma errores HTTP a mensajes amigables, 4) Carga automáticamente. Los servicios (@apis) definen interfaces tipadas para cada respuesta. Implementé error handling centralizado con try-catch en Effects, mapeo de errores HTTP a acciones Redux. Resultado: código type-safe, mejor debugging, experiencia de usuario consistente."
+                },
+                {
+                  title: "UI Responsiva con Angular Material + Tailwind + Animaciones",
+                  description: "Diseñé componentes reutilizables usando Angular Material + Tailwind CSS. Material proporciona componentes accesibles (buttons, forms, tables, dialogs). Tailwind CSS customiza estilos con utility classes. Implementé animaciones personalizadas Angular (expandCollapse, slide, zoom) para transiciones suaves. Sidebars responsivos (left, right) con breakpoints adaptables. Formularios reactivos con validación en tiempo real. Paleta de colores consistente con tema claro/oscuro compatible con múltiples dispositivos."
+                },
+                {
+                  title: "Asistente de chat con IA (NestJS, Angular y OpenAI)",
+                  description: "Implementé un asistente de chat in-app (Asistente xtecharg) para atender dudas sobre pedidos, envíos, pagos y la tienda. Backend: módulo NestJS con integración a OpenAI API, prompt engineering y respuestas en streaming seguras. Frontend: widget Angular (botón flotante, modal, acciones rápidas Pedido, Envíos, Pago, Contacto), manejo de mensajes en tiempo real y UX alineada con la plataforma. Flujo end-to-end con DTOs tipados y manejo de errores."
+                }
+              ],
+              LEARNINGS: [
+                "Arquitectura modular de aplicaciones complejas: separación de concerns, bajo acoplamiento, SOLID principles aplicados en producción.",
+                "Patrones de diseño en producción: Strategy, Factory, Guard, Observer, Decorator, Repository.",
+                "NestJS advanced: módulos, Guards, Interceptors, custom decorators, validación con class-validator.",
+                "TypeORM: relaciones de entidades complejas, queries optimizadas, migrations, conexión pooling, índices estratégicos.",
+                "Angular 19 Standalone API: arquitectura modular, standalone components, composición sin NgModule.",
+                "NgRx state management: Actions, Reducers, Effects, Selectors memorizados, DevTools debugging avanzado.",
+                "Multi-payment integration: abstracción de proveedores con Strategy Pattern, manejo de errores, reconciliación de transacciones.",
+                "Seguridad multinivel: OAuth2/Google API, JWT con refresh tokens, RBAC granular, validación de datos, HTTPS.",
+                "Asistente de chat con IA in-app: NestJS + OpenAI API, widget Angular, respuestas en streaming, prompt engineering."
+              ],
+              IMAGES: [
+                "assets/imgs/xtech/xtech_15.png",
+                "assets/imgs/xtech/xtech_14.png",
+                "assets/imgs/xtech/xtech_1.svg",
+                "assets/imgs/xtech/xtech_2.svg",
+                "assets/imgs/xtech/xtech_3.svg",
+                "assets/imgs/xtech/xtech_4.svg",
+                "assets/imgs/xtech/xtech_5.svg",
+                "assets/imgs/xtech/xtech_6.svg",
+                "assets/imgs/xtech/xtech_7.svg",
+                "assets/imgs/xtech/xtech_8.svg",
+                "assets/imgs/xtech/xtech_9.svg",
+                "assets/imgs/xtech/xtech_10.svg",
+                "assets/imgs/xtech/xtech_11.svg",
+                "assets/imgs/xtech/xtech_12.svg",
+                "assets/imgs/xtech/xtech_13.svg"
+              ],
+              TECHNOLOGIES: [
+                "Angular 19 Standalone",
+                "Angular Material",
+                "Tailwind CSS",
+                "Angular CDK (Drag & Drop)",
+                "RxJS & Angular Signals",
+                "NgRx con Effects y Selectors",
+                "NestJS 11",
+                "TypeORM",
+                "PostgreSQL 17",
+                "JWT Authentication",
+                "OAuth2/Google API Auth",
+                "Docker (Multi-stage builds)",
+                "Docker Compose",
+                "Dokploy",
+                "GitHub Actions CI/CD",
+                "Swagger/OpenAPI",
+                "Jest (Unit Testing)",
+                "TypeScript (Strict Mode)",
+                "Git",
+                "Google Cloud Platform",
+                "Google Cloud Storage",
+                "Google Cloud SQL",
+                "Mercado Pago API",
+                "CoinPayments API",
+                "OpenAI API",
+                "Cloudinary API"
+              ],
+              DURATION: "JUL 2025 — MAR 2026",
+              EMPLOYMENT_TYPE: "Tiempo Parcial",
+              LINKS: {
+                WEBSITE: "XTECHARG",
+                LOGO: "assets/imgs/xtecharg_bg.png",
+                GITHUB: "https://github.com/xtecharg",
+                LINK: ""
               }
             }
           }
