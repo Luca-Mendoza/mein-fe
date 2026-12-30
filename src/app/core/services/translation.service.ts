@@ -221,7 +221,7 @@ export class TranslationService {
             }
           },
           LOS_JAZMINES: {
-            DATE_FROM: "OCT 2024 – DEC 2026",
+            DATE_FROM: "OCT 2024 – MAR 2026",
             TITLE: "Lead Full-Stack Engineer · Los Jazmines",
             PREVIEW: "Production e-commerce platform for Los Jazmines Florería (Tandil, AR). Scheduled delivery & store pickup with Google Maps, Mercado Pago Checkout Pro, AI support assistant, real-time notifications, and full sales backoffice.",
             DESCRIPTION: "Production e-commerce platform for Los Jazmines Florería (Tandil, AR). Scheduled delivery & store pickup with Google Maps, Mercado Pago Checkout Pro, AI support assistant, real-time notifications, and full sales backoffice.",
@@ -312,7 +312,7 @@ export class TranslationService {
                 "Dokploy & Nginx",
                 "TypeScript"
               ],
-              DURATION: "OCT 2024 — DEC 2026",
+              DURATION: "OCT 2024 — MAR 2026",
               EMPLOYMENT_TYPE: "Freelance",
               LINKS: {
                 WEBSITE: "losjazminesarg.com",
@@ -775,7 +775,7 @@ export class TranslationService {
             }
           },
           LOS_JAZMINES: {
-            DATE_FROM: "OCT 2024 – DIC 2026",
+            DATE_FROM: "OCT 2024 – MAR 2026",
             TITLE: "Lead Full-Stack Engineer · Los Jazmines",
             PREVIEW: "Plataforma e-commerce en producción para Los Jazmines Florería (Tandil, AR). Envíos programados y retiro en sucursal con Google Maps, Mercado Pago Checkout Pro, asistente IA de soporte, notificaciones en tiempo real y backoffice integral de ventas.",
             DESCRIPTION: "Plataforma e-commerce en producción para Los Jazmines Florería (Tandil, AR). Envíos programados y retiro en sucursal con Google Maps, Mercado Pago Checkout Pro, asistente IA de soporte, notificaciones en tiempo real y backoffice integral de ventas.",
@@ -866,7 +866,7 @@ export class TranslationService {
                 "Dokploy & Nginx",
                 "TypeScript"
               ],
-              DURATION: "OCT 2024 — DIC 2026",
+              DURATION: "OCT 2024 — MAR 2026",
               EMPLOYMENT_TYPE: "Independiente",
               LINKS: {
                 WEBSITE: "losjazminesarg.com",
