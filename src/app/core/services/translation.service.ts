@@ -225,7 +225,7 @@ export class TranslationService {
             TITLE: "Lead Full-Stack Engineer · Los Jazmines",
             PREVIEW: "Production e-commerce platform for Los Jazmines Florería (Tandil, AR). Scheduled delivery & store pickup with Google Maps, Mercado Pago Checkout Pro, AI support assistant, real-time notifications, and full sales backoffice.",
             DESCRIPTION: "Production e-commerce platform for Los Jazmines Florería (Tandil, AR). Scheduled delivery & store pickup with Google Maps, Mercado Pago Checkout Pro, AI support assistant, real-time notifications, and full sales backoffice.",
-            EMPLOYMENT_STATUS: "Freelance Professional",
+            EMPLOYMENT_STATUS: "Professional Independent",
             LINKEDIN_LABEL: "losjazminesarg.com",
             LINKEDIN_URL: "https://losjazminesarg.com",
             EXECUTIVE_SUMMARY: "Lead Full-Stack Engineer for Los Jazmines Florería (losjazminesarg.com), a production floral e-commerce platform built with Angular 21 Standalone + SSR and NestJS 11 + PostgreSQL. Designed and built the storefront (occasion-based catalog, product care guides, reactive cart & coupons), multi-step checkout (scheduled delivery slots in Tandil or store pickup with embedded Google Maps and WhatsApp notifications), hybrid Mercado Pago + manual payments, AI support chat (OpenAI API with rate limiting), and a comprehensive administrative backoffice.",
